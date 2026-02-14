@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width,initial-scale=1">
+		<title>PARA MI NIÑA - Un hilo invisible</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<div id="Hilo invisible" aria-hidden="true"></div>
+
+		<main class="container">
+			<section class="intro">
+				<h1>PARA MI NIÑA: Un hilo invisible</h1>
+				<p>.</p>
+			</section>
+
+			<div class="album" role="list">
+				<section class="photo" role="listitem">
+					<img src="Assets/photo1.jpg" alt="Paisaje 1">
+					<h3>Nosotros</h3>
+					<p class="poem">Tenia que empezar con los dos.</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo2.jpg" alt="Paisaje 2">
+					<h3>Tantas noches nos hemos desvelado </h3>
+					<p class="poem">juntos desde la distancia.</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo3.jpg" alt="Paisaje 3">
+					<h3>conectados por lo intangible</h3>
+					<p class="poem">donde el cielo me hace sentirte cerca.</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo4.jpg" alt="Paisaje 4">
+					<h3>Y cosas cotidianas</h3>
+					<p class="poem">Que al estar contigo son increibles.</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo5.jpg" alt="Paisaje 5">
+					<h3>Que se vuelven mas grandes </h3>
+					<p class="poem">Y marcan momentos muy nuestros.</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo6.jpg" alt="Paisaje 6">
+					<h3>Como el sol</h3>
+					<p class="poem">Como nuestro primer atardecer juntos .</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo7.jpg" alt="Paisaje 7">
+					<h3>Como nuestras palabras</h3>
+					<p class="poem">que conecta con fuerza aquello que sentimos.</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo8.jpg" alt="Paisaje 8">
+					<h3>Por como nos cuidamos</h3>
+					<p class="poem">Asi como el principito con su rosa.</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo9.jpg" alt="Paisaje 9">
+					<h3>Siendo el uno para el otro </h3>
+					<p class="poem">Asi como una nucita.</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo10.jpg" alt="Paisaje 10">
+					<h3>Aquel lugar seguro</h3>
+					<p class="poem">complementandonos .</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo11.jpg" alt="Paisaje 11">
+					<h3>Y aquel lugar </h3>
+					<p class="poem">Para convertirnos en uno solo .</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo12.jpg" alt="Paisaje 12">
+					<h3>Donde somos complices</h3>
+					<p class="poem">Como el sol y la luna lo son con el cielo .</p>
+				</section>
+
+				<section class="photo" role="listitem">
+					<img src="Assets/photo13.jpg" alt="Paisaje 13">
+					<h3>QUIEAMODORARTE</h3>
+					<p class="poem">FELIZ SAN VALENTIN.</p>
+				</section>
+
+				<section class="photo video" role="listitem">
+					<video controls src="Assets/video.mp4" poster="Assets/video-poster.jpg"></video>
+					<h3>PD: tu me das paz</h3>
+					<p class="poem">ESTO SER TANTO TUYO                                COMO MIO .</p>
+				</section>
+			</div>
+
+			<section class="player">
+				<audio id="audio" preload="none"></audio>
+				<div class="controls" aria-label="Controles de reproducción">
+					<button id="prev" aria-label="Anterior">⏮️ Anterior</button>
+					<button id="play" aria-label="Reproducir">▶️ Play</button>
+					<button id="pause" aria-label="Pausa">⏸️ Pausa</button>
+					<button id="next" aria-label="Siguiente">⏭️ Siguiente</button>
+				</div>
+			</section>
+		</main>
+
+		<!-- Lightbox para pantalla completa -->
+		<div id="lightbox" class="lightbox" aria-hidden="true">
+			<button class="lightbox__close" aria-label="Cerrar">✕</button>
+			<div class="lightbox__content">
+				<img class="lightbox__img" src="" alt="">
+				<video class="lightbox__video" controls src="" style="display:none"></video>
+				<div class="lightbox__caption">
+					<h3 class="lightbox__title"></h3>
+					<p class="lightbox__poem"></p>
+				</div>
+			</div>
+		</div>
+
+		<script src="script.js" defer></script>
+	</body>
+</html>
